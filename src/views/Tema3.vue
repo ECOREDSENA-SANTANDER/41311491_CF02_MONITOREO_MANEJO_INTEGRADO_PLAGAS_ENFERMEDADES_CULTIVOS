@@ -116,7 +116,7 @@
               .tarjeta.bg-white.p-4.p-lg-5.h-100
                 TarjetaAudio.color-acento-botones.mb-0(
                 texto="Depuración y normalización de datos"
-                :audio="require_src('@/assets/actividad/audio/end-game-success.mp3')"
+                :audio="require_src('@/assets/actividad/audio/CF2-4131149_Monitoreo_manejo_integrado_plagas_enfermedades_arvenses_cultivos.mp3')"
               ).mb-4
                 p.mb-0 Se invita a escuchar el pódcast sobre #[b “La depuración y normalización de datos”], donde conocerás la importancia de revisar, organizar y estandarizar la información obtenida durante el monitoreo agrícola para garantizar registros confiables y facilitar su posterior análisis e interpretación.
 
