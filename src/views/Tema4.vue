@@ -324,7 +324,7 @@
         .titulo-sexto.mb-4
           h5 Figura 3.
           | Proceso de gestión, análisis y mejoramiento de la información
-        img(src='@/assets/curso/tema4/16.svg', alt='')
+        img(src='@/assets/curso/tema4/16.svg', alt='Diagrama que presenta las ocho etapas del proceso de gestión, análisis y mejoramiento de la información, desde la recolección de datos hasta la documentación y el seguimiento de las mejoras.')
     
     p.mb-0(data-aos="fade-left") Asimismo, se fortalecieron las competencias para formular planes de manejo, proponer acciones de mejora y documentar los resultados del proceso de monitoreo, utilizando la información analizada como soporte para las decisiones técnicas. De esta manera, el componente contribuye al desarrollo de un proceso de monitoreo continuo, en el que los datos se transforman en información útil para mejorar el manejo integrado de plagas, enfermedades y arvenses, optimizar los recursos y favorecer la productividad y sostenibilidad de los sistemas agrícolas.
     
