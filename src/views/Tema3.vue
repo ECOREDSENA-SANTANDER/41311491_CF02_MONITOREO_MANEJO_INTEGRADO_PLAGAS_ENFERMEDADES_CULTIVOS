@@ -81,8 +81,8 @@
                 td Identificar dos registros con el mismo punto, fecha y hora de monitoreo.
               tr
                 td Revisión de fechas
-                td Comprobar que los datos correspondan al período correcto.
-                td Verificar que una observación corresponde a la fecha de la visita de campo.
+                td Comprobar que los datos correspondan al periodo correcto.
+                td Verificar que una observación corresponda a la fecha de la visita de campo.
               tr
                 td Verificación de códigos
                 td Confirmar la correcta identificación de lotes, puntos o variables.
@@ -259,14 +259,14 @@
       .col-lg-5.d-none.d-lg-block
         img(src='@/assets/curso/tema3/15.png')
 
-    h3.mb-5(data-aos="fade-left") b)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Importancia para el manejo integrado
+    h3.mb-5(data-aos="fade-left") b) Importancia para el manejo integrado
 
     .row.justify-content-center.align-items-center.mb-5
       .col-lg-5.mb-lg-0.mb-0.pe-lg-0.d-none.d-lg-block(data-aos="fade-right")
         img(src='@/assets/curso/tema3/16.png')
       .col-lg-7.ps-lg-0(data-aos="fade-left")
         .bg1.mb-0.p-4.p-lg-4
-          img.img-t.mb-4.mx-lg-4.mt-lg-3(src='@/assets/curso/tema3/17.svg', alt='')
+          img.img-t.mb-4.mx-lg-4.mt-lg-3(src='@/assets/curso/tema3/17.svg')
           p.mb-4.mx-lg-4.mb-lg-4 El análisis conjunto de variables productivas y fitosanitarias permite pasar de una observación aislada a una visión más completa del comportamiento del cultivo. La información puede ayudar a reconocer situaciones que requieren seguimiento, identificar posibles factores asociados con la aparición o aumento de problemas fitosanitarios y aportar elementos para definir acciones de manejo.
           p.mb-0.mx-lg-4.mb-lg-4 Sin embargo, los resultados deben utilizarse como apoyo para la toma de decisiones y no como única fuente de decisión. Es necesario relacionarlos con los niveles de afectación, las características del cultivo, las condiciones ambientales, los antecedentes del lote y los demás criterios técnicos establecidos para el manejo integrado de plagas, enfermedades y arvenses.
 
@@ -378,7 +378,7 @@
               i.lista-ul__vineta
               p.mb-0 Los criterios técnicos establecidos para esa situación.
 
-    h3.mb-4(data-aos="fade-left") a)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	Relación entre los resultados y las decisiones
+    h3.mb-4(data-aos="fade-left") a) Relación entre los resultados y las decisiones
   
     p.mb-5(data-aos="fade-right") La toma de decisiones debe seguir una secuencia lógica:
 

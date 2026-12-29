@@ -127,7 +127,7 @@
                 td Determina quién realizará o coordinará la acción.
               tr
                 td Tiempo de implementación
-                td Establece el período previsto para desarrollar la mejora.
+                td Establece el periodo previsto para desarrollar la mejora.
               tr
                 td Indicador de seguimiento
                 td Permite comprobar si la acción está produciendo cambios.
@@ -213,7 +213,7 @@
       .col-lg-12
         img(src='@/assets/curso/tema4/8.png')
 
-    strong.tig(data-aos="fade-left") a)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+    strong.tig(data-aos="fade-left") a) 
     | La presentación de resultados permite comunicar de manera clara los principales hallazgos obtenidos durante el procesamiento y análisis de la información. Para ello pueden utilizarse diferentes recursos, dependiendo del tipo y cantidad de datos disponibles. Los resultados pueden presentarse mediante:
 
     .row.justify-content-center.align-items-center.mb-5.mt-5(data-aos="fade-right")
@@ -278,7 +278,7 @@
 
     p.mb-5(data-aos="fade-left") #[b Nota:] la presentación de resultados debe evitar conclusiones que no estén respaldadas por la información disponible. El aprendiz debe aprender a diferenciar entre lo que realmente muestran los datos y las posibles explicaciones que requieren una revisión adicional.
 
-    h3.mb-4(data-aos="fade-right") b)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Seguimiento de las acciones de mejora
+    h3.mb-4(data-aos="fade-right") b) Seguimiento de las acciones de mejora
     
     p.mb-4(data-aos="fade-left") El seguimiento permite comprobar si las acciones propuestas fueron realmente implementadas y si produjeron los resultados esperados. Para realizarlo es necesario establecer previamente qué se va a revisar, quién será responsable, cuándo se realizará la revisión y qué indicador permitirá comprobar el avance.
     p.mb-5(data-aos="fade-right") Por ejemplo, si se propone mejorar la calidad de los registros de monitoreo, el seguimiento puede comparar la cantidad de registros incompletos antes y después de implementar la acción de mejora. De esta manera, se puede determinar si la propuesta produjo un cambio positivo. El seguimiento puede incluir:
@@ -315,7 +315,7 @@
         img(src='@/assets/curso/tema4/14.png')
       .col-lg-7.ps-lg-0(data-aos="fade-left")
         .bg1.mb-0.p-4.p-lg-4
-          img.img-t.mb-4.mx-lg-4.mt-lg-4(src='@/assets/curso/tema4/15.svg', alt='')
+          img.img-t.mb-4.mx-lg-4.mt-lg-4(src='@/assets/curso/tema4/15.svg')
           p.mb-4.mx-lg-4 El seguimiento convierte el monitoreo en un proceso continuo de aprendizaje y mejoramiento, en el cual la información obtenida permite evaluar las acciones realizadas y generar nuevas decisiones. De esta manera, el aprendiz desarrolla la capacidad de utilizar los datos no solamente para describir lo que ocurre en el cultivo, sino también para proponer mejoras, documentarlas, evaluar sus resultados y contribuir al manejo integrado de plagas, enfermedades y arvenses.
           p.mb-0.mx-lg-4.mb-lg-3 Este componente permitió fortalecer las capacidades necesarias para gestionar, procesar, verificar y analizar la información obtenida durante el monitoreo agrícola, reconociendo la importancia de contar con datos organizados, confiables y útiles para la toma de decisiones. El aprendiz desarrolló conocimientos relacionados con la captura y organización de información, el uso de herramientas estadísticas, geográficas y digitales, así como la validación, depuración e interpretación de variables productivas y fitosanitarias.
 

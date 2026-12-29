@@ -19,7 +19,7 @@
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-8
         .bg2.p-lg-5.p-4.mb-4 
-          p.mb-4 El procesamiento y análisis de la información mediante estadística descriptiva, geoestadística, Sistemas de Información Geográfica (SIG) y herramientas de procesamiento digital de imágenes permite identificar tendencias, patrones, relaciones y comportamientos espaciales de las variables productivas y fitosanitarias.
+          p.mb-4 El procesamiento y análisis de la información mediante estadística descriptiva, geoestadística, sistemas de información geográfica (SIG) y herramientas de procesamiento digital de imágenes permite identificar tendencias, patrones, relaciones y comportamientos espaciales de las variables productivas y fitosanitarias.
           p.mb-0 La correlación entre estas variables contribuye a reconocer situaciones relevantes para el manejo del cultivo y sustenta la toma de decisiones basada en criterios técnicos. A partir de los resultados obtenidos, el aprendiz estará en capacidad de establecer prioridades, formular propuestas de mejora, elaborar planes de manejo integrado, documentar técnicamente los procesos y realizar seguimiento a las acciones implementadas. 
         p.mb-0 La presentación de los resultados mediante informes, tablas, gráficos, mapas y otros productos facilita la comunicación de los hallazgos y favorece la evaluación de las estrategias aplicadas, promoviendo una gestión de la información agrícola orientada al análisis, la toma de decisiones y el mejoramiento continuo.
       .col-lg-4.d-none.d-lg-block

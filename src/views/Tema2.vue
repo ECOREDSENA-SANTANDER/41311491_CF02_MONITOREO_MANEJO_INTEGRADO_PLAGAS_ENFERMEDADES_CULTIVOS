@@ -17,7 +17,7 @@
             p.mb-0 Una vez organizada la información, es necesario utilizar herramientas que permitan transformarla en resultados comprensibles. El procesamiento consiste en preparar los datos para su análisis, mientras que el análisis busca identificar comportamientos, relaciones, tendencias, patrones y diferencias que puedan aportar información para la gestión del cultivo.
             br
             br
-            p.mb-0 Las herramientas estadísticas, geoestadísticas, los Sistemas de Información Geográfica y los programas de procesamiento digital de imágenes permiten analizar información desde diferentes perspectivas.
+            p.mb-0 Las herramientas estadísticas, geoestadísticas, los sistemas de información geográfica y los programas de procesamiento digital de imágenes permiten analizar información desde diferentes perspectivas.
 
 
     separador
@@ -44,15 +44,15 @@
           .row.justify-content-between.align-items-center
             .col.mb-3.mb-sm-0.mx-lg-4
               h4.mb-3 Video. Estadística descriptiva, gráficas e informes estadísticos
-              p.mb-0 Se presenta una descripción de la estadística descriptiva y la importancia que tiene en este momento para la toma de decisiones. 
+              p.mb-0 Se presenta una descripción de la estadística descriptiva y su importancia para la toma de decisiones. 
             .col-sm-auto.pe-lg-5
-              a.boton.color-acento-botones(href="https://youtu.be/9IqUeIAjtSk" target="_blank")
+              a.boton.color-acento-botones(href="https://youtu.be/9IqUeIAjtSk" target="_blank" title="Video. Estadística descriptiva, gráficas e informes estadísticos")
                 span Abrir video
                 i.fas.fa-file-video
     
-    h3.mb-5 a)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Medidas de tendencia central
+    h3.mb-5 a) Medidas de tendencia central
 
-    p.mb-5(data-aos="fade-right") Las medidas de tendencia central permiten encontrar un valor que represente, de manera general, el comportamiento de un grupo de datos. Las principales son la media, mediana y moda.
+    p.mb-4(data-aos="fade-right") Las medidas de tendencia central permiten encontrar un valor que represente, de manera general, el comportamiento de un grupo de datos. Las principales son la media, mediana y moda.
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-12
@@ -88,7 +88,7 @@
                 td Es el valor que aparece más veces dentro de un grupo de datos.
                 td Permite identificar la cantidad de individuos de una plaga que se repite con mayor frecuencia durante el monitoreo.
     
-    h3.mb-5 b)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Medidas de dispersión
+    h3.mb-5 b) Medidas de dispersión
     
     p.mb-5(data-aos="fade-left") Las medidas de dispersión permiten saber qué tan parecidos o diferentes son los datos entre sí. 
 
@@ -126,7 +126,7 @@
     
     p.mb-5(data-aos="fade-left") Por ejemplo, si en diferentes puntos de un lote se encuentra una cantidad de plagas muy similar, la variación será baja. Si en algunos puntos se encuentran pocas plagas y en otros se encuentran muchas, la variación será mayor. Esta información puede ser útil para identificar si el problema fitosanitario está distribuido de manera uniforme o si se concentra en determinadas zonas.
 
-    h3.mb-5(data-aos="fade-right") c)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Tablas
+    h3.mb-5(data-aos="fade-right") c) Tablas
     
     p.mb-5(data-aos="fade-left") Las tablas son una forma de organizar los datos en filas y columnas para facilitar su lectura y comparación. Son especialmente útiles cuando se tiene una cantidad considerable de información.
 
@@ -164,7 +164,7 @@
 
     p.mb-5(data-aos="fade-right") Una tabla permite observar rápidamente qué puntos presentan valores bajos o altos y facilita posteriormente el cálculo de promedios y otras medidas estadísticas.
 
-    h3.mb-5 d)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Gráficos
+    h3.mb-5 d) Gráficos
     
     p.mb-5(data-aos="fade-right") Los gráficos permiten representar los datos mediante elementos visuales, como barras, líneas o puntos. Su principal ventaja es que facilitan la comprensión de la información sin necesidad de revisar todos los números.
 
@@ -255,7 +255,7 @@
 
     p.mb-5 #[b Nota:] no existe un gráfico que sea adecuado para todos los casos. La elección depende del tipo de información disponible y de lo que se desea comunicar.
 
-    h3.mb-5(data-aos="fade-right") e)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ¿Por qué es importante la estadística descriptiva en el monitoreo?
+    h3.mb-5(data-aos="fade-right") e) ¿Por qué es importante la estadística descriptiva en el monitoreo?
     
     .row.justify-content-center.align-items-center.mb-0(data-aos="fade-left")
       .col-lg-7
@@ -320,11 +320,11 @@
 
     separador
     #t_2_3.titulo-segundo.mb-5
-      h2 2.3 Sistemas de Información Geográfica (SIG) para el análisis de información
+      h2 2.3 Sistemas de información geográfica (SIG) para el análisis de información
     
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5(data-aos="fade-right")
       .col-lg-7
-        p.mb-4 Los Sistemas de Información Geográfica permiten almacenar, organizar, consultar, analizar y representar información asociada a una ubicación geográfica.
+        p.mb-4 Los sistemas de información geográfica permiten almacenar, organizar, consultar, analizar y representar información asociada a una ubicación geográfica.
         p.mb-4 La información puede organizarse mediante capas que representan diferentes elementos del territorio o del cultivo. Por ejemplo, una capa puede contener los límites del lote, otra los puntos de monitoreo y otra los registros asociados a una determinada variable.
         p.mb-0 Entre las operaciones que pueden realizarse se encuentran:
       .col-lg-5.d-none.d-lg-block
